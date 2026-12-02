@@ -78,7 +78,7 @@ def test_nyaify(in_text: str, out_text: str) -> None:
         (1.0, True),
     ],
 )
-def test_emoji(strength: float, has_emoji: bool) -> None:  # noqa: FBT001 - yes
+def test_emoji(strength: float, has_emoji: bool) -> None:  # ruff: ignore[boolean-type-hint-positional-argument] - yes
     """Test adding emojis."""
     output = emoji("I love dogs!", strength)
     assert any(emoji_ in output for emoji_ in EMOJIS) == has_emoji
