@@ -33,7 +33,7 @@ EMOJIS = [
     "σωσ",
     "òωó",
     "(///ˬ///✿)",
-    "(U ﹏ U)",  # noqa: RUF001 - literally the point...
+    "(U ﹏ U)",  # ruff: ignore[ambiguous-unicode-character-string] - literally the point...
     "( ͡o ω ͡o )",
     "ʘwʘ",
     ":3",
@@ -48,7 +48,7 @@ EMOJIS = [
     "rawr",
     "^^",
     "^^;;",
-    "(ˆ ﻌ ˆ)♡",  # noqa: RUF001 - literally the point...
+    "(ˆ ﻌ ˆ)♡",  # ruff: ignore[ambiguous-unicode-character-string] - literally the point...
     "^•ﻌ•^",
     "/(^•ω•^)",
     "(✿oωo)",
