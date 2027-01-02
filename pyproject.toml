@@ -55,7 +55,7 @@ select = ["ALL"]
 ignore = [
     "missing-copyright-notice", # (Missing copyright notice at top of file)
     "suspicious-non-cryptographic-random-usage", # (Standard pseudo-random generators are not suitable for cryptographic purposes) - Really?
-    "docstring-missing-returns", # (`return` is not documented in docstring) - TODO
+    "missing-docstring-returns-section", # (`return` is not documented in docstring) - TODO
 ]
 
 [tool.ruff.lint.extend-per-file-ignores]
